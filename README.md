@@ -38,7 +38,7 @@ O resultado é um relatório executivo com 8 achados, cada um estruturado em *o 
 
 ## Relatório completo
 
-📄 [Ver o relatório executivo em PDF] 
+📄 [Relatorio_Executivo_Vendas_Ecommerce_2021-2025.pdf] 
 
 
 ## Observação sobre os dados
